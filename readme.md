@@ -44,8 +44,11 @@ Illustration sets which have free and premium versions.
 - [Pandemic Illustrations](https://deliciousdesign.store/pandemic.html) - Pandemic preparedness illustrations for your pandemic related content
 - [Self Space Illustrations](https://selfspace.design) - 20 pretty illustrations for your next product
 - [Shape.so](https://shape.so) - 4300+ icons, illustrations exportable to SVG, React & Lottie
+- [Animalz](https://animalz.design) - 15+ cute fully rigged 3D animals with Blender source files
+- [Avatarz](https://avatarz.design) - 8,000+ upper-body 3D avatar combinations with a Blender generator
 - [Fontz](https://fontz.design) - Free and premium 3D fonts with Blender source files
 - [Handz](https://handz.design) - Free library of 320+ diverse 3D hand illustrations with Blender source files
+- [Headz - Petz Edition](https://threedee.design/products/3d-models/headz-petz-edition/) - Free 3D pet heads (Husky, Cat, Shiba Inu) fully rigged and animated
 - [Mockupz](https://mockupz.design) - Free 3D mockup scenes for showcasing your design work
 - [Ouch! Illustrations](https://icons8.com/ouch) - Stylish illustrations for better UX
 - [Robotz](https://threedee.design/cartoon-robot) - Free modular 3D cartoon robot with customizable heads, bodies and hands
@@ -60,12 +63,21 @@ Awesome paid illustrations for your creativity
 - [Juicy Illustrations](https://craftwork.design/juicy-illustrations) - A set of illustrations with customizable 80 items
 - [Struct Illustrations](https://struct.rocks) - An illustrations set of 40 stories and incidents from the IT world.
 - [Stubborn Illustrations](https://stubborn.rocks) - An illustrations set of 30 little exciting stories from the startup world
+- [Anonymouz](https://threedee.design/products/3d-models/3d-cartoon-character/) - Faceless rigged 3D cartoon characters for adults, kids and muscular types
 - [Characterz](https://characterz.design) - 9,000+ customizable diverse 3D character illustrations with Blender source files
 - [Chibiz](https://threedee.design/products/3d-models/chibi-3d-model/) - Modular chibi 3D characters with mix-and-match outfits, hair, and accessories
 - [Emojiz](https://emojiz.design) - 77+ animated 3D emoji illustrations with Blender source files
+- [Emoticonz](https://threedee.design/products/3d-models/3d-emoji/) - 93 looping animated 3D emojis in PNG, GIF, MOV and Blender
+- [Headz](https://headz.design) - 40+ cute 3D rigged heads with multiple races and styles
+- [Humanz](https://threedee.design/products/3d-models/humanz/) - Professional fully rigged 3D cartoon human models with millions of customization options
 - [Iconz](https://iconz.design) - 460+ 3D icons in multiple angles and materials
 - [Illustrationz](https://illustrationz.design) - 100+ 3D character illustration packs with 167M+ combinations
+- [Mascotz](https://threedee.design/products/3d-models/3d-cartoon-mascots/) - 5 fully rigged 3D cartoon mascots (Lion, Zebra, Bull, Wolf)
+- [Petz](https://threedee.design/products/3d-models/petz/) - Cute fully rigged 3D pets (dog and cat) with Blender source files
+- [Stickz](https://threedee.design/products/3d-models/stick-figure/) - 2 billion+ combinations of 3D stick figure characters
 - [Storytale](https://storytale.io/) - Hundreds of illustrations for web and app projects
+- [Vehiclez](https://vehiclez.design) - Cartoon fully rigged 3D vehicles with Blender source files
+- [Worldz](https://worldz.design) - Build your own 3D world with city assets and a world generator
 
 ## Miscellaneous
 
